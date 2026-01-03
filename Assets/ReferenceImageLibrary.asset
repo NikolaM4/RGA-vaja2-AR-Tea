@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4976373505283741942
+  m_GuidHigh: 14591169939617595027
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5339568675391747672
+      m_GuidHigh: 11192728158135243930
+    m_SerializedTextureGuid:
+      m_GuidLow: 167948063993813207
+      m_GuidHigh: 4245384157884679723
+    m_Size: {x: 0.159, y: 0.159}
+    m_SpecifySize: 1
+    m_Name: TeaCup
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5209399086062292150
+      m_GuidHigh: 17286872530855939735
+    m_SerializedTextureGuid:
+      m_GuidLow: 13746287399070732537
+      m_GuidHigh: 4686751133793663883
+    m_Size: {x: 0.159, y: 0.11062006}
+    m_SpecifySize: 1
+    m_Name: Plate
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5172019455881171686
+      m_GuidHigh: 3077676110114118557
+    m_SerializedTextureGuid:
+      m_GuidLow: 13638047257294465719
+      m_GuidHigh: 14645949587904360186
+    m_Size: {x: 0.159, y: 0.159}
+    m_SpecifySize: 1
+    m_Name: Teapot
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4632041766816079676
+      m_GuidHigh: 18274890116589522816
+    m_SerializedTextureGuid:
+      m_GuidLow: 17205127130905381550
+      m_GuidHigh: 10887058872930629129
+    m_Size: {x: 0.159, y: 0.159}
+    m_SpecifySize: 1
+    m_Name: TeaBox
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5533040867411542247
+      m_GuidHigh: 18262313065365268646
+    m_SerializedTextureGuid:
+      m_GuidLow: 18056179416044049568
+      m_GuidHigh: 4847204625446526088
+    m_Size: {x: 0.148, y: 0.09866667}
+    m_SpecifySize: 1
+    m_Name: SugarBowl
+    m_Texture: {fileID: 0}
